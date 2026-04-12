@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "descricao": "comer",
+    "categoria": "& C:/Users/Pichau/AppData/Local/Microsoft/WindowsApps/python3.11.exe c:/Users/Pichau/Downloads/todo_simples_v2/test_app.py",
+    "prazo": "1",
+    "feita": false
+  },
+  {
+    "id": 2,
+    "descricao": "correr",
+    "categoria": "saude",
+    "prazo": "2026-04-12",
+    "feita": false
+  }
+]
