@@ -1,13 +1,11 @@
-# 📝 To-Do List / Estudos
 
-Aplicação CLI simples para gerenciar tarefas e estudos no terminal.
 
 ## Estrutura
 
 ```
-todo_simples/
-├── app.py           # Toda a aplicação
-├── test_app.py      # Testes com pytest
+Lista_De_tarefas 1.0.0
+├── app.py         
+├── test_app.py      
 ├── requirements.txt
 └── README.md
 ```
@@ -38,11 +36,12 @@ ruff check app.py test_app.py
 
 ## Funcionalidades
 
-- ➕ Adicionar tarefa (descrição, categoria, prazo)
-- 📋 Listar tarefas (pendentes e concluídas separadas)
-- ✅ Marcar tarefa como concluída
-- 🗑️ Remover tarefa por ID
-- 💾 Dados salvos em `tarefas.json`
+- Adicionar tarefa (descrição, categoria, prazo)
+- Listar tarefas (pendentes e concluídas separadas)
+- Marcar tarefa como concluída
+- Remover tarefa por ID
+-
+- Dados salvos em `tarefas.json`
 
 ## Versão
 
