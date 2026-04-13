@@ -2,19 +2,19 @@
 
 ---
 
-## 📌 Descrição do Problema Real
+## Descrição do Problema Real
 
 Muitos estudantes e trabalhadores enfrentam dificuldades para organizar suas tarefas diárias, compromissos e rotinas de estudo. A falta de um sistema simples de acompanhamento leva à procrastinação, esquecimento de prazos e queda de produtividade. Esse problema afeta especialmente pessoas que não têm acesso ou familiaridade com ferramentas digitais complexas.
 
 ---
 
-## 💡 Proposta de Solução
+## Proposta de Solução
 
 Uma aplicação de linha de comando (CLI) leve e intuitiva que permite registrar, acompanhar e gerenciar tarefas do dia a dia — sem necessidade de internet, cadastro ou configuração complexa. O usuário consegue adicionar tarefas, definir categoria e prazo, marcar como concluída, editar e remover, tudo pelo terminal.
 
 ---
 
-## 👥 Público-alvo
+## Público-alvo
 
 - Estudantes que precisam organizar rotinas de estudo
 - Profissionais que desejam controlar tarefas sem depender de apps externos
@@ -47,7 +47,7 @@ Uma aplicação de linha de comando (CLI) leve e intuitiva que permite registrar
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 todo-list/
@@ -77,7 +77,7 @@ todo-list/
 git clone https://Rextravil@github.com/Rextravil/LISTA_DE_TAREFAS.git
 cd Lista_De_tarefas 2.0.0
 
-# 2. (Opcional) Crie um ambiente virtual
+# 2.Crie um ambiente virtual
 python -m venv .venv
 .venv\Scripts\activate        # Windows
 
@@ -87,44 +87,22 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Execução
+## Execução
 
 ```bash
 python app.py
 ```
 
-Você verá o menu interativo:
-
-```
-  ───────────────────────────────────────────────────────
-  📝  LISTA DE TAREFAS  v3
-  ───────────────────────────────────────────────────────
-  1 · Adicionar   2 · Listar   3 · Concluir
-  4 · Editar      5 · Remover  0 · Sair
-```
 
 > Os dados são salvos automaticamente no arquivo `tarefas.json` na mesma pasta.
 
 ---
 
-## 🧪 Como Rodar os Testes
+## Como Rodar os Testes
 
 ```bash
 pytest test_app.py -v
 ```
-
-Saída esperada:
-
-```
-test_app.py::test_descricao_vazia          PASSED
-test_app.py::test_descricao_muito_longa    PASSED
-test_app.py::test_descricao_valida         PASSED
-test_app.py::test_adicionar_tarefa         PASSED
-test_app.py::test_concluir_tarefa          PASSED
-test_app.py::test_remover_tarefa           PASSED
-test_app.py::test_persistencia             PASSED
-```
-
 ---
 
 ## 🔍 Como Rodar o Lint
@@ -132,25 +110,6 @@ test_app.py::test_persistencia             PASSED
 ```bash
 ruff check app.py test_app.py
 ```
-
-Para corrigir automaticamente o que for possível:
-
-```bash
-ruff check --fix app.py test_app.py
-```
-
----
-
-## 🔄 Pipeline CI (GitHub Actions)
-
-A pipeline roda automaticamente em todo `push` e `pull_request`:
-
-1. Setup do Python 3.12
-2. Instalação das dependências
-3. Lint com `ruff`
-4. Testes com `pytest`
-
----
 
 ## 👤 Autor
 
